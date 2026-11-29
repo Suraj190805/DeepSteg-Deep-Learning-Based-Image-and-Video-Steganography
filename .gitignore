@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.py[cod]
+*.pyo
+.DS_Store
+.ipynb_checkpoints/
+
+# Generated data, model checkpoints, and outputs
+Deep-Learning-Projects/data/
+Deep-Learning-Projects/models/
+Deep-Learning-Projects/outputs/
